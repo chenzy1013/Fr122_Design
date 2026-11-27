@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>设计输入 · Fr122 横剖面设计</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="dashboard.css">
+  <script type="module" src="design-input.js"></script>
+</head>
+<body>
+  <aside class="rail">
+    <a class="brand" href="./"><span class="brand-mark">Fr</span><span><strong>Fr122</strong><small>横剖面设计</small></span></a>
+    <nav aria-label="主导航">
+      <a aria-current="page" href="./">设计输入</a>
+      <a href="components.html" data-layout-link>构件配置</a>
+      <a href="dashboard.html?case=latest" data-return>设计结果与报告</a>
+    </nav>
+    <div class="rail-footer">船舶与海洋工程结构设计</div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><span>课程设计 <span class="divider">/</span> <strong>设计输入</strong></span><span class="standard">CCS 2022</span></header>
+    <main class="page input-page">
+      <header class="page-title"><div><h1>设计输入</h1><p>选择一套课程载荷，或直接编辑数值使用自定义工况。</p></div></header>
+      <div class="input-grid">
+        <form class="panel input-panel" id="design-form">
+          <div class="panel-heading"><h2>工况参数</h2></div>
+          <div class="form-body">
+            <fieldset><legend>载荷来源</legend><div class="fields">
+              <label>组别<select name="group" disabled><option value="custom">自定义参数</option></select></label>
+              <label>载荷工况<select name="case" disabled><option value="0">工况一</option><option value="1">工况二</option></select></label>
+            </div></fieldset>
+            <fieldset><legend>主尺度</legend><div class="fields">
+              <label>规范船长 L<span class="number-field"><input name="L" type="number" min="0.01" step="any" required><span>m</span></span></label>
+              <label>结构吃水 d<span class="number-field"><input name="d" type="number" min="0.01" max="14.599999" step="any" required><span>m</span></span></label>
+            </div></fieldset>
+            <fieldset><legend>题给许用静水载荷</legend><div class="fields">
+              <label>中拱弯矩 M<sub>sh</sub><span class="number-field"><input name="Msh" type="number" min="0" step="any" required><span>kN·m</span></span></label>
+              <label>中垂弯矩 M<sub>ss</sub><span class="number-field"><input name="Mss" type="number" max="0" step="any" required><span>kN·m</span></span></label>
+              <label>正剪力 N<sub>sh</sub><span class="number-field"><input name="Nsh" type="number" min="0" step="any" required><span>kN</span></span></label>
+              <label>负剪力 N<sub>ss</sub><span class="number-field"><input name="Nss" type="number" max="0" step="any" required><span>kN</span></span></label>
+            </div></fieldset>
+          </div>
+          <div class="form-footer"><button type="submit" class="button primary" id="calculate" disabled>计算并查看结果</button><p id="run-status" role="status">正在读取课程工况…</p></div>
+        </form>
+        <aside class="panel input-guide" aria-labelledby="guide-title">
+          <header class="panel-heading"><h2 id="guide-title">输入说明</h2></header>
+          <dl>
+            <div><dt>符号约定</dt><dd>中拱弯矩、正剪力取正。中垂弯矩、负剪力取负。</dd></div>
+            <div><dt>工况来源</dt><dd>预设来自课程《各组设计参数》，包含 A–I 组各两套载荷。每次独立计算一套工况。</dd></div>
+            <div><dt>构件布置</dt><dd id="active-layout">使用 Fr122 基准配置。</dd><dd><a class="member-button" href="components.html" data-layout-link>编辑构件配置</a></dd></div>
+            <div><dt>计算输出</dt><dd>计算完成后可查看交互剖面和各阶段校核，下载 HTML 简报与 JSON 计算记录。</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

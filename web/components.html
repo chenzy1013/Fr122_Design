@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>构件配置 · Fr122 横剖面设计</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="dashboard.css">
+  <script type="module" src="components.js"></script>
+</head>
+<body>
+  <aside class="rail">
+    <a class="brand" href="./"><span class="brand-mark">Fr</span><span><strong>Fr122</strong><small>横剖面设计</small></span></a>
+    <nav aria-label="主导航">
+      <a href="./" data-input-link>设计输入</a>
+      <a href="components.html" aria-current="page">构件配置</a>
+      <a href="dashboard.html?case=latest" data-result-link>设计结果与报告</a>
+    </nav>
+    <div class="rail-footer">船舶与海洋工程结构设计</div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><span>课程设计 <span class="divider">/</span> <strong>构件配置</strong></span><span class="standard">CCS 2022</span></header>
+    <main class="page components-page">
+      <header class="page-title">
+        <div><h1>构件配置</h1><p>编辑 Fr122 的板段和纵骨。保存后，下一次计算使用本页配置。</p></div>
+        <a class="button secondary" href="./" data-input-link>返回设计输入</a>
+      </header>
+      <section class="panel reference-drawing" aria-labelledby="reference-title">
+        <header class="panel-heading">
+          <div><h2 id="reference-title">基准横剖面</h2><p>坐标单位为 m，点击图上构件可定位到下方表格。</p></div>
+          <span class="standard">Fr122</span>
+        </header>
+        <figure class="drawing"><canvas id="reference-canvas" aria-label="Fr122 基准构件布置图"></canvas></figure>
+        <div class="legend">
+          <span><i class="plate-line"></i>总纵有效板段</span>
+          <span><i class="shape-line"></i>构造板段</span>
+          <span><i class="bone-line"></i>球扁钢纵骨</span>
+          <span><i class="tee-line"></i>焊接 T 型纵骨</span>
+        </div>
+      </section>
+      <form id="layout-form" class="panel" aria-labelledby="layout-title">
+        <header class="panel-heading table-heading">
+          <div><h2 id="layout-title">构件参数</h2><p id="edit-summary" aria-live="polite">正在读取基准构件…</p><p id="layout-status" role="status"></p></div>
+          <div class="layout-actions">
+            <button type="button" class="button secondary" id="reset-layout" disabled>恢复基准</button>
+            <button type="submit" class="button primary" id="save-layout" disabled>保存配置</button>
+          </div>
+        </header>
+        <div class="table-toolbar">
+          <div class="table-tabs" role="group" aria-label="构件类别">
+            <button type="button" data-kind="plates" aria-pressed="true">板段</button>
+            <button type="button" data-kind="bones" aria-pressed="false">纵骨</button>
+          </div>
+          <label for="layout-search">搜索</label><input type="search" id="layout-search" placeholder="编号、部位或规格组">
+        </div>
+        <p class="layout-hint" id="plate-hint">偏移量以基准坐标为起点。Δy 向外舷为正，Δz 向上为正。停用板段时，其上纵骨一并退出计算。</p>
+        <p class="layout-hint" id="bone-hint" hidden>纵骨沿宿主板由端点 1 向端点 2 移动。同规格组统一换型。调整位置或启用状态后，请按实际布置填写间距、带板宽度和跨距。</p>
+        <div class="table-scroll layout-table">
+          <table id="plates-table" aria-label="板段配置" aria-describedby="plate-hint">
+            <thead><tr><th scope="col">启用</th><th scope="col">板段</th><th scope="col">件数</th><th scope="col">Δy（m）</th><th scope="col">Δz（m）</th><th scope="col">板格间距（m）</th><th scope="col">跨距（m）</th></tr></thead>
+            <tbody id="plates-rows"></tbody>
+          </table>
+          <table id="bones-table" aria-label="纵骨配置" aria-describedby="bone-hint" hidden>
+            <thead><tr><th scope="col">启用</th><th scope="col">纵骨 / 宿主板</th><th scope="col">件数</th><th scope="col">沿板偏移（m）</th><th scope="col">型材类别</th><th scope="col">间距（m）</th><th scope="col">带板宽度（m）</th><th scope="col">跨距（m）</th></tr></thead>
+            <tbody id="bones-rows"></tbody>
+          </table>
+          <p class="layout-hint" id="layout-empty" hidden>没有匹配的构件。</p>
+        </div>
+      </form>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fr122 设计简报 · D_2</title>
+<style>
+  body { max-width: 760px; margin: 28px auto; padding: 0 18px; color: #17263a;
+          font: 15px/1.5 system-ui, "Microsoft YaHei", sans-serif; }
+  h1 { margin: 0; font-size: 28px; }
+  h2 { margin: 18px 0 6px; font-size: 17px; }
+  p { margin: 6px 0; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th, td { padding: 3px 8px; border-bottom: 1px solid #dce4ec; text-align: right; }
+  th:first-child { text-align: left; }
+  thead { background: #edf2f5; }
+  tbody th { font-weight: 500; }
+  @media print { body { margin: 0; padding: 0; font-size: 11pt; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Fr122 横剖面设计简报</h1>
+  <p>34,800 DWT 散货船第 3 货舱 · D_2 · CCS 2022</p>
+  <p><strong>当前课程计算约束通过</strong></p>
+  <h2>工况参数</h2>
+  <p>规范船长 165 m，结构吃水 9.1 m。</p>
+  <p>中拱、中垂静水弯矩 1,240,000、-1,020,000 kN·m。<br>
+     正、负静水剪力 87,600、-87,200 kN。</p>
+  <h2>纵向构件面积</h2>
+  <table>
+    <thead><tr><th scope="col">尺寸阶段</th><th scope="col">毛面积（m²）</th></tr></thead>
+    <tbody><tr><th scope="row">局部初选</th><td>2.706557</td></tr><tr><th scope="row">可行基准</th><td>3.212263</td></tr><tr><th scope="row">最终方案</th><td>3.195379</td></tr></tbody>
+  </table>
+  <p>相对本工况基准减幅 0.526%，调整 8 轮，比较 410 个优化候选。</p>
+  <h2>最终方案校核</h2>
+  <table>
+    <thead><tr><th scope="col">校核项目</th><th scope="col">利用比</th><th scope="col">控制构件</th><th scope="col">判定</th></tr></thead>
+    <tbody><tr><th scope="row">局部板厚</th><td>1.000000</td><td>—</td><td>通过</td></tr><tr><th scope="row">纵骨局部 W/I</th><td>0.995720</td><td>—</td><td>通过</td></tr><tr><th scope="row">围板上缘扶强材</th><td>0.028216</td><td>—</td><td>通过</td></tr><tr><th scope="row">箱桁横骨材</th><td>0.997444</td><td>—</td><td>通过</td></tr><tr><th scope="row">最小 W/I</th><td>0.802697</td><td>—</td><td>通过</td></tr><tr><th scope="row">总纵弯曲</th><td>0.999991</td><td>—</td><td>通过</td></tr><tr><th scope="row">总纵剪切</th><td>0.999852</td><td>—</td><td>通过</td></tr><tr><th scope="row">板格压屈</th><td>0.998181</td><td>GR-02</td><td>通过</td></tr><tr><th scope="row">板格剪屈</th><td>0.998634</td><td>SS-05</td><td>通过</td></tr><tr><th scope="row">纵骨屈曲</th><td>0.884686</td><td>DL5</td><td>通过</td></tr><tr><th scope="row">双壳净宽</th><td>0.995211</td><td>—</td><td>通过</td></tr></tbody>
+  </table>
+  <p>利用比限值 1.000。计算沿用课程 Fr122 剖面及支承假设，CCS 8.15.3 附加侧向屈曲暂缓。</p>
+</main>
+</body>
+</html>

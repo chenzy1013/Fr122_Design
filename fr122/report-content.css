@@ -1,0 +1,41 @@
+.report-content h2 { margin: 0 -17px 12px; padding: 14px 17px; border-bottom: 1px solid var(--line); font-size: 1.13rem; font-weight: 650; line-height: 1.35; }
+.report-content h3 { margin: 1.05rem 0 .45rem; font-size: 1rem; }
+.report-content p { margin: .35rem 0 .65rem; }
+.report-content .muted { color: var(--muted); }
+.report-content .ok { color: #146d5d; font-weight: 650; }
+.report-content .fail { color: var(--danger); font-weight: 700; }
+.report-content span.ok, .report-content span.fail { display: inline-block; padding: 2px 7px; border-radius: 4px; background: var(--teal-soft); }
+.report-content span.fail { background: #fbebed; }
+.report-content .card { min-width: 0; padding: 0 17px 12px; border: 1px solid var(--line); border-radius: 7px; background: var(--paper); }
+.report-content .card + .card, .report-content #round-detail { margin-top: 16px; }
+.report-content .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 12px; margin: 12px 0; }
+.report-content .metric { padding: 10px 13px; border: 1px solid var(--line); border-radius: 5px; background: #f7fafc; }
+.report-content .metric span { display: block; color: var(--muted); font-size: .88rem; }
+.report-content .metric strong { font-size: 1.35rem; font-variant-numeric: tabular-nums; }
+.report-content .drawing { display: grid; grid-template-columns: minmax(0, 1fr) 225px; gap: 14px; align-items: start; }
+.report-content .drawing p { font-size: .88rem; }
+.report-content .chart { display: block; width: 100%; height: clamp(255px, 27vw, 394px); border: 1px solid #e0e8ed; border-radius: 4px; background: #f9fcfd; cursor: crosshair; }
+.report-content .annotation { padding: 11px 12px; border: 1px solid var(--line); border-radius: 4px; background: #f5f8fb; font-size: .9rem; }
+.report-content .swatch { display: inline-block; width: 15px; margin-right: 7px; border-top: 2px solid currentColor; vertical-align: middle; }
+.report-content button, .report-content select { min-height: 34px; padding: 4px 9px; border: 1px solid #cbd7e1; border-radius: 5px; background-color: var(--paper); color: var(--ink); font: inherit; }
+.report-content button, .report-content select, .report-content summary { cursor: pointer; }
+.report-content button:not(:disabled):hover { border-color: #9bafbe; background: #f6f9fb; }
+.report-content button:disabled { opacity: .55; cursor: default; }
+.report-content select { appearance: none; padding-right: 31px; background-image: linear-gradient(45deg, transparent 50%, #52677a 50%), linear-gradient(135deg, #52677a 50%, transparent 50%); background-position: calc(100% - 15px) 50%, calc(100% - 10px) 50%; background-size: 5px 5px; background-repeat: no-repeat; }
+.report-content :focus-visible { outline: 3px solid #2dafa1; outline-offset: 3px; }
+.report-content .table-wrap { overflow-x: auto; margin: 8px 0 12px; border: 1px solid var(--line); }
+.report-content table { width: 100%; border-collapse: collapse; font-size: .89rem; font-variant-numeric: tabular-nums; }
+.report-content th, .report-content td { padding: 7px 11px; border-bottom: 1px solid #e4ebf0; text-align: left; vertical-align: top; }
+.report-content th { background: #eff4f7; color: #425767; font-weight: 650; white-space: nowrap; }
+.report-content td.num { text-align: right; white-space: nowrap; }
+.report-content tbody tr:last-child td { border-bottom: 0; }
+.report-content tbody tr:nth-child(even) { background: #f8fafc; }
+.report-content tbody tr:hover { background: var(--teal-soft); }
+.report-content details { margin: 8px 0; border-top: 1px solid var(--line); }
+.report-content summary { padding: 9px 0; color: #2d495c; font-weight: 650; }
+.report-content summary:hover { color: var(--teal); }
+.report-content .toolbar { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; margin: 10px 0; }
+.report-content .pagination { margin-left: auto; color: var(--muted); font-size: .88rem; }
+.report-content .notes li { margin: 7px 0; }
+@media (max-width: 1080px) { .report-content .drawing { grid-template-columns: minmax(0, 1fr) 185px; } }
+@media (max-width: 820px) { .report-content .drawing { grid-template-columns: minmax(0, 1fr); } }

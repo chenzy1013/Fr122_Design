@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>设计结果与报告 · Fr122 横剖面设计</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="../fr122/report-content.css">
+  <script type="module" src="dashboard.js"></script>
+</head>
+<body>
+  <aside class="rail">
+    <a class="brand" href="#overview"><span class="brand-mark">Fr</span><span><strong>Fr122</strong><small>横剖面设计</small></span></a>
+    <nav aria-label="课程设计导航">
+      <a href="./" data-edit>设计输入</a>
+      <a href="components.html" data-layout-link>构件配置</a>
+      <a aria-current="location" href="#overview" data-section>结果总览</a>
+      <a href="#section-view" data-section>剖面与校核</a>
+      <a href="#member-view" data-section>构件明细</a>
+      <div class="nav-label">计算过程</div>
+      <a href="#loads" data-section>输入与载荷</a>
+      <a href="#initial" data-section>初选与首次校核</a>
+      <a href="#baseline" data-section>基准调整</a>
+      <a href="#opt" data-section>优化记录</a>
+      <a href="#final" data-section>最终方案</a>
+      <a href="#rules" data-section>规范与说明</a>
+    </nav>
+    <div class="rail-footer">船舶与海洋工程结构设计</div>
+  </aside>
+
+  <div class="workspace" id="overview">
+    <header class="topbar">
+      <span>设计结果与报告 <span class="divider">/</span> <strong id="active-section">结果总览</strong></span>
+      <span class="standard">CCS 2022</span>
+    </header>
+    <main class="page">
+      <header class="page-title">
+        <div><h1>Fr122 横剖面设计</h1><p>34,800 DWT 散货船 · 第 3 货舱 · 船中 0.4L 范围</p></div>
+        <a class="button primary" href="./" data-edit>设计输入</a>
+      </header>
+
+      <div class="case-bar">
+        <label for="result-case">结果工况</label>
+        <select id="result-case" disabled><option value="sample_D_1">D 组 · 工况一（算例）</option><option value="sample_D_2">D 组 · 工况二（算例）</option></select>
+        <span class="case-source" id="case-source" role="status">正在读取课程结果…</span>
+        <div class="downloads">
+          <a class="button secondary" id="download" hidden>下载 HTML 简报</a>
+          <a class="button secondary" id="download-record" hidden>下载 JSON 记录</a>
+        </div>
+      </div>
+
+      <div id="result" hidden>
+        <div id="dashboard-overview">
+          <dl class="metrics" id="metrics" aria-label="当前阶段指标"></dl>
+
+          <section class="analysis-grid" id="section-view" aria-label="剖面与校核">
+            <article class="panel section-panel" aria-labelledby="section-title">
+              <header class="panel-heading">
+                <div><h2 id="section-title">横剖面模型</h2><p id="section-meta"></p></div>
+                <label class="stage-control" for="result-stage">尺寸阶段<select id="result-stage"></select></label>
+              </header>
+              <div class="drawing"><canvas id="section-canvas" role="img" aria-label="Fr122 横剖面，坐标单位为米"></canvas></div>
+              <div class="legend"><span><i class="plate-line"></i>总纵有效板</span><span><i class="shape-line"></i>其他板段</span><span><i class="bone-line"></i>纵骨</span><span><i class="axis-line"></i>中和轴</span></div>
+              <div class="selection" id="member-selection" aria-live="polite">点击剖面或构件编号，查看该阶段的实选尺寸。</div>
+            </article>
+
+            <article class="panel checks-panel" aria-labelledby="checks-title">
+              <header class="panel-heading"><div><h2 id="checks-title">校核利用比</h2><p>规范限值为 1.000</p></div><span id="stage-status" class="status-tag"></span></header>
+              <div class="checks" id="checks"></div>
+            </article>
+          </section>
+
+          <section class="panel" id="member-view" aria-labelledby="members-title">
+            <header class="panel-heading table-heading">
+              <div><h2 id="members-title">构件明细</h2><p>按当前尺寸阶段查看实选规格和屈曲利用比</p></div>
+              <div class="table-tabs" role="group" aria-label="构件类别">
+                <button type="button" data-type="plates" aria-pressed="true">板段</button>
+                <button type="button" data-type="bones" aria-pressed="false">纵骨</button>
+              </div>
+            </header>
+            <div class="table-toolbar">
+              <label for="member-search">搜索</label><input type="search" id="member-search" placeholder="编号、位置或规格">
+              <label for="member-filter">范围</label><select id="member-filter"><option value="all">全部</option><option value="over">屈曲超限</option></select>
+              <label for="member-order">排序</label><select id="member-order"><option value="ratio">屈曲比降序</option><option value="id">构件编号</option></select>
+            </div>
+            <div class="table-scroll"><table aria-label="构件计算结果"><thead id="member-head"></thead><tbody id="member-rows"></tbody></table></div>
+            <div class="table-footer"><span id="member-count" role="status"></span><div><button type="button" id="prev-page">上一页</button><span id="page-count"></span><button type="button" id="next-page">下一页</button></div></div>
+          </section>
+
+        </div>
+        <div id="report-content" class="report-content" hidden></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
