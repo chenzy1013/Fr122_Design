@@ -1,0 +1,729 @@
+{
+  "drawing": "DC081210,110,001典型横剖面图-O.dxf",
+  "scantlings": [
+    {
+      "member": "DK-01",
+      "handle": "3D9A7",
+      "label": "2210X26/22 DH36",
+      "size": "26"
+    },
+    {
+      "member": "DK-02",
+      "handle": "3D98F",
+      "label": "2200X26/22 DH36",
+      "size": "26"
+    },
+    {
+      "member": "HC-01",
+      "handle": "39B63",
+      "label": "13/9.5 AH36",
+      "size": "13"
+    },
+    {
+      "member": "HC-02",
+      "handle": "39B5F",
+      "label": "700×20/16 AH36",
+      "size": "20"
+    },
+    {
+      "member": "TS-01",
+      "handle": "39B14",
+      "label": "26/22  DH36",
+      "size": "26"
+    },
+    {
+      "member": "TS-02",
+      "handle": "3992C",
+      "label": "20/16 AH32",
+      "size": "20"
+    },
+    {
+      "member": "TS-03",
+      "handle": "3992F",
+      "label": "<>x15/11.5 AH32",
+      "size": "15"
+    },
+    {
+      "member": "SS-01",
+      "handle": "399C1",
+      "label": "<>x16/13 AH32",
+      "size": "16"
+    },
+    {
+      "member": "SS-02",
+      "handle": "399BA",
+      "label": "<>x15/11.5 AH32",
+      "size": "15"
+    },
+    {
+      "member": "SS-03",
+      "handle": "399AF",
+      "label": "<>x15/11.5 AH32",
+      "size": "15"
+    },
+    {
+      "member": "SS-04",
+      "handle": "399A5",
+      "label": "<>x15/11.5 AH32",
+      "size": "15"
+    },
+    {
+      "member": "SS-05",
+      "handle": "399A4",
+      "label": "<>x15/11.5 AH32",
+      "size": "15"
+    },
+    {
+      "member": "SS-06",
+      "handle": "39927",
+      "label": "<>x26/22.5 DH36",
+      "size": "26"
+    },
+    {
+      "member": "IS-01",
+      "handle": "3D935",
+      "label": "<>x19/15 AH32",
+      "size": "19"
+    },
+    {
+      "member": "IS-02",
+      "handle": "3990C",
+      "label": "<>x19/15 AH32",
+      "size": "19"
+    },
+    {
+      "member": "IS-03",
+      "handle": "39B6A",
+      "label": "(17/13 AH32)",
+      "size": "17"
+    },
+    {
+      "member": "IS-04",
+      "handle": "39B4E",
+      "label": "(16/12 AH32)",
+      "size": "16"
+    },
+    {
+      "member": "IS-05",
+      "handle": "39B4F",
+      "label": "(16/12 AH32)",
+      "size": "16"
+    },
+    {
+      "member": "SF-01",
+      "handle": "40FE9",
+      "label": "12/9AH32",
+      "size": "12"
+    },
+    {
+      "member": "SF-02",
+      "handle": "3998D",
+      "label": "11/8AH32",
+      "size": "11"
+    },
+    {
+      "member": "OB-01",
+      "handle": "39926",
+      "label": "<>×20/17 AH32",
+      "size": "20"
+    },
+    {
+      "member": "OB-02",
+      "handle": "39925",
+      "label": "<>×20/17 AH32",
+      "size": "20"
+    },
+    {
+      "member": "OB-03",
+      "handle": "39939",
+      "label": "2400×20/17 AH32",
+      "size": "20"
+    },
+    {
+      "member": "OB-04",
+      "handle": "39938",
+      "label": "<>×18/15 AH32",
+      "size": "18"
+    },
+    {
+      "member": "OB-05",
+      "handle": "3D809",
+      "label": "<>×17/14 AH32",
+      "size": "17"
+    },
+    {
+      "member": "OB-06",
+      "handle": "3D81F",
+      "label": "<>×16/13 AH32",
+      "size": "16"
+    },
+    {
+      "member": "BG-01",
+      "handle": "39B8C",
+      "label": "1800×16/13 AH32",
+      "size": "16"
+    },
+    {
+      "member": "BG-02",
+      "handle": "39B93",
+      "label": "16/13 AH32",
+      "size": "16"
+    },
+    {
+      "member": "IB-01",
+      "handle": "399CE",
+      "label": "<>x21/15.5 AH32",
+      "size": "21"
+    },
+    {
+      "member": "IB-02",
+      "handle": "3D835",
+      "label": "1550X21/15.5 AH32",
+      "size": "21"
+    },
+    {
+      "member": "IB-03",
+      "handle": "399D2",
+      "label": "<>x21/15.5 AH32",
+      "size": "21"
+    },
+    {
+      "member": "IB-04",
+      "handle": "39B88",
+      "label": "<>x21/15.5 AH32",
+      "size": "21"
+    },
+    {
+      "member": "IB-05",
+      "handle": "39B89",
+      "label": "<>x21/15.5 AH32",
+      "size": "21"
+    },
+    {
+      "member": "IB-06",
+      "handle": "39B8A",
+      "label": "<>x21/15.5 AH32",
+      "size": "21"
+    },
+    {
+      "member": "IB-07",
+      "handle": "39B8B",
+      "label": "<>x21/15.5 AH32",
+      "size": "21"
+    },
+    {
+      "member": "IB-08",
+      "handle": "39B8B",
+      "label": "<>x21/15.5 AH32",
+      "size": "21"
+    },
+    {
+      "member": "GR-01",
+      "handle": "399D8",
+      "label": "13/10.5 AH32",
+      "size": "13"
+    },
+    {
+      "member": "GR-02",
+      "handle": "399DE",
+      "label": "12/9 AH32",
+      "size": "12"
+    },
+    {
+      "member": "GR-03",
+      "handle": "399E1",
+      "label": "12/9 AH32",
+      "size": "12"
+    },
+    {
+      "member": "GR-04",
+      "handle": "399E3",
+      "label": "12/9 AH32",
+      "size": "12"
+    },
+    {
+      "member": "GR-05",
+      "handle": "399E6",
+      "label": "12/9 AH32",
+      "size": "12"
+    },
+    {
+      "member": "DL1",
+      "handle": "3993E",
+      "label": "FB 300x26/22 AH36",
+      "size": "FB 300×26"
+    },
+    {
+      "member": "DL2",
+      "handle": "3993E",
+      "label": "FB 300x26/22 AH36",
+      "size": "FB 300×26"
+    },
+    {
+      "member": "DL3",
+      "handle": "3993E",
+      "label": "FB 300x26/22 AH36",
+      "size": "FB 300×26"
+    },
+    {
+      "member": "DL4",
+      "handle": "3993E",
+      "label": "FB 300x26/22 AH36",
+      "size": "FB 300×26"
+    },
+    {
+      "member": "DL5",
+      "handle": "3993E",
+      "label": "FB 300x26/22 AH36",
+      "size": "FB 300×26"
+    },
+    {
+      "member": "WL1",
+      "handle": "410FD",
+      "label": "(HP 300x12/9 AH36)",
+      "size": "HP 300×12"
+    },
+    {
+      "member": "WL2",
+      "handle": "410FD",
+      "label": "(HP 300x12/9 AH36)",
+      "size": "HP 300×12"
+    },
+    {
+      "member": "WL3",
+      "handle": "39B6D",
+      "label": "(HP 300x12/8 AH36)",
+      "size": "HP 300×12"
+    },
+    {
+      "member": "WL4",
+      "handle": "39B6D",
+      "label": "(HP 300x12/8 AH36)",
+      "size": "HP 300×12"
+    },
+    {
+      "member": "WL5",
+      "handle": "3993B",
+      "label": "FB 300x26/22 AH36",
+      "size": "FB 300×26"
+    },
+    {
+      "member": "WL6",
+      "handle": "3993B",
+      "label": "FB 300x26/22 AH36",
+      "size": "FB 300×26"
+    },
+    {
+      "member": "SL1",
+      "handle": "3994B",
+      "label": "HP 240x11/8 AH32",
+      "size": "HP 240×11"
+    },
+    {
+      "member": "SL2",
+      "handle": "3994B",
+      "label": "HP 240x11/8 AH32",
+      "size": "HP 240×11"
+    },
+    {
+      "member": "SL3",
+      "handle": "3994A",
+      "label": "HP 220x10/7 AH32",
+      "size": "HP 220×10"
+    },
+    {
+      "member": "SL4",
+      "handle": "3994A",
+      "label": "HP 220x10/7 AH32",
+      "size": "HP 220×10"
+    },
+    {
+      "member": "SL5",
+      "handle": "3994A",
+      "label": "HP 220x10/7 AH32",
+      "size": "HP 220×10"
+    },
+    {
+      "member": "SL6",
+      "handle": "39949",
+      "label": "HP 200x10/7 AH32",
+      "size": "HP 200×10"
+    },
+    {
+      "member": "SL7",
+      "handle": "39949",
+      "label": "HP 200x10/7 AH32",
+      "size": "HP 200×10"
+    },
+    {
+      "member": "SL8",
+      "handle": "39949",
+      "label": "HP 200x10/7 AH32",
+      "size": "HP 200×10"
+    },
+    {
+      "member": "SL9",
+      "handle": "39949",
+      "label": "HP 200x10/7 AH32",
+      "size": "HP 200×10"
+    },
+    {
+      "member": "SL10",
+      "handle": "410F8",
+      "label": "HP 280x12/9 AH36",
+      "size": "HP 280×12"
+    },
+    {
+      "member": "SL11",
+      "handle": "39948",
+      "label": "HP 280x12/8 AH36",
+      "size": "HP 280×12"
+    },
+    {
+      "member": "SL12",
+      "handle": "39948",
+      "label": "HP 280x12/8 AH36",
+      "size": "HP 280×12"
+    },
+    {
+      "member": "SL13",
+      "handle": "39948",
+      "label": "HP 280x12/8 AH36",
+      "size": "HP 280×12"
+    },
+    {
+      "member": "HL1",
+      "handle": "39946",
+      "label": "HP 260x11/8 AH32",
+      "size": "HP 260×11"
+    },
+    {
+      "member": "HL2",
+      "handle": "39946",
+      "label": "HP 260x11/8 AH32",
+      "size": "HP 260×11"
+    },
+    {
+      "member": "HL3",
+      "handle": "39946",
+      "label": "HP 260x11/8 AH32",
+      "size": "HP 260×11"
+    },
+    {
+      "member": "HL4",
+      "handle": "39946",
+      "label": "HP 260x11/8 AH32",
+      "size": "HP 260×11"
+    },
+    {
+      "member": "HL5",
+      "handle": "39B72",
+      "label": "(HP 240x11/8 AH32)",
+      "size": "HP 240×11"
+    },
+    {
+      "member": "HL6",
+      "handle": "39B73",
+      "label": "(HP 240x11/8 AH32)",
+      "size": "HP 240×11"
+    },
+    {
+      "member": "HL7",
+      "handle": "39B73",
+      "label": "(HP 240x11/8 AH32)",
+      "size": "HP 240×11"
+    },
+    {
+      "member": "HL8",
+      "handle": "39B73",
+      "label": "(HP 240x11/8 AH32)",
+      "size": "HP 240×11"
+    },
+    {
+      "member": "HL9",
+      "handle": "39B73",
+      "label": "(HP 240x11/8 AH32)",
+      "size": "HP 240×11"
+    },
+    {
+      "member": "IL1",
+      "handle": "39956",
+      "label": "T 300x11/9+120x12/10 AH32",
+      "size": "T 300×11 + 120×12"
+    },
+    {
+      "member": "IL3",
+      "handle": "39B3A",
+      "label": "HP 280x11/8 AH32",
+      "size": "HP 280×11"
+    },
+    {
+      "member": "IL4",
+      "handle": "39B3A",
+      "label": "HP 280x11/8 AH32",
+      "size": "HP 280×11"
+    },
+    {
+      "member": "IL6",
+      "handle": "39B3A",
+      "label": "HP 280x11/8 AH32",
+      "size": "HP 280×11"
+    },
+    {
+      "member": "IL7",
+      "handle": "39B3A",
+      "label": "HP 280x11/8 AH32",
+      "size": "HP 280×11"
+    },
+    {
+      "member": "IL8",
+      "handle": "39B3A",
+      "label": "HP 280x11/8 AH32",
+      "size": "HP 280×11"
+    },
+    {
+      "member": "IL10",
+      "handle": "39B3A",
+      "label": "HP 280x11/8 AH32",
+      "size": "HP 280×11"
+    },
+    {
+      "member": "IL11",
+      "handle": "39B3A",
+      "label": "HP 280x11/8 AH32",
+      "size": "HP 280×11"
+    },
+    {
+      "member": "IL12",
+      "handle": "39B3A",
+      "label": "HP 280x11/8 AH32",
+      "size": "HP 280×11"
+    },
+    {
+      "member": "IL14",
+      "handle": "39B3A",
+      "label": "HP 280x11/8 AH32",
+      "size": "HP 280×11"
+    },
+    {
+      "member": "IL15",
+      "handle": "39B3A",
+      "label": "HP 280x11/8 AH32",
+      "size": "HP 280×11"
+    },
+    {
+      "member": "IL16",
+      "handle": "39B3A",
+      "label": "HP 280x11/8 AH32",
+      "size": "HP 280×11"
+    },
+    {
+      "member": "BL1",
+      "handle": "39970",
+      "label": "T 300x11/9+120x12/10 AH32",
+      "size": "T 300×11 + 120×12"
+    },
+    {
+      "member": "BL3",
+      "handle": "39971",
+      "label": "HP 260x11/9 AH32",
+      "size": "HP 260×11"
+    },
+    {
+      "member": "BL4",
+      "handle": "39971",
+      "label": "HP 260x11/9 AH32",
+      "size": "HP 260×11"
+    },
+    {
+      "member": "BL6",
+      "handle": "39971",
+      "label": "HP 260x11/9 AH32",
+      "size": "HP 260×11"
+    },
+    {
+      "member": "BL7",
+      "handle": "39971",
+      "label": "HP 260x11/9 AH32",
+      "size": "HP 260×11"
+    },
+    {
+      "member": "BL8",
+      "handle": "39971",
+      "label": "HP 260x11/9 AH32",
+      "size": "HP 260×11"
+    },
+    {
+      "member": "BL10",
+      "handle": "39971",
+      "label": "HP 260x11/9 AH32",
+      "size": "HP 260×11"
+    },
+    {
+      "member": "BL11",
+      "handle": "39971",
+      "label": "HP 260x11/9 AH32",
+      "size": "HP 260×11"
+    },
+    {
+      "member": "BL12",
+      "handle": "39971",
+      "label": "HP 260x11/9 AH32",
+      "size": "HP 260×11"
+    },
+    {
+      "member": "BL14",
+      "handle": "39971",
+      "label": "HP 260x11/9 AH32",
+      "size": "HP 260×11"
+    },
+    {
+      "member": "BL15",
+      "handle": "39971",
+      "label": "HP 260x11/9 AH32",
+      "size": "HP 260×11"
+    },
+    {
+      "member": "BL16",
+      "handle": "39971",
+      "label": "HP 260x11/9 AH32",
+      "size": "HP 260×11"
+    },
+    {
+      "member": "GS2-1",
+      "handle": "40E55",
+      "label": "HP120X8",
+      "size": "HP 120×8"
+    },
+    {
+      "member": "GS2-2",
+      "handle": "40E54",
+      "label": "HP120X8",
+      "size": "HP 120×8"
+    },
+    {
+      "member": "GS3-1",
+      "handle": "40E57",
+      "label": "HP120X8",
+      "size": "HP 120×8"
+    },
+    {
+      "member": "GS3-2",
+      "handle": "40E56",
+      "label": "HP120X8",
+      "size": "HP 120×8"
+    },
+    {
+      "member": "GS4-1",
+      "handle": "40E59",
+      "label": "HP120X8",
+      "size": "HP 120×8"
+    },
+    {
+      "member": "GS4-2",
+      "handle": "40E58",
+      "label": "HP120X8",
+      "size": "HP 120×8"
+    }
+  ],
+  "effective_members": [
+    "BG-01",
+    "BG-02",
+    "BL1",
+    "BL10",
+    "BL11",
+    "BL12",
+    "BL14",
+    "BL15",
+    "BL16",
+    "BL3",
+    "BL4",
+    "BL6",
+    "BL7",
+    "BL8",
+    "DK-01",
+    "DK-02",
+    "DL1",
+    "DL2",
+    "DL3",
+    "DL4",
+    "DL5",
+    "GR-01",
+    "GR-02",
+    "GR-03",
+    "GS2-1",
+    "GS2-2",
+    "GS3-1",
+    "GS3-2",
+    "HL1",
+    "HL2",
+    "HL3",
+    "HL4",
+    "HL5",
+    "HL6",
+    "HL7",
+    "HL8",
+    "HL9",
+    "IB-01",
+    "IB-02",
+    "IB-03",
+    "IB-04",
+    "IB-05",
+    "IB-06",
+    "IB-07",
+    "IB-08",
+    "IL1",
+    "IL10",
+    "IL11",
+    "IL12",
+    "IL14",
+    "IL15",
+    "IL16",
+    "IL3",
+    "IL4",
+    "IL6",
+    "IL7",
+    "IL8",
+    "IS-01",
+    "IS-02",
+    "IS-03",
+    "IS-04",
+    "IS-05",
+    "OB-01",
+    "OB-02",
+    "OB-03",
+    "OB-04",
+    "OB-05",
+    "OB-06",
+    "SF-01",
+    "SF-02",
+    "SL1",
+    "SL10",
+    "SL11",
+    "SL12",
+    "SL13",
+    "SL2",
+    "SL3",
+    "SL4",
+    "SL5",
+    "SL6",
+    "SL7",
+    "SL8",
+    "SL9",
+    "SS-01",
+    "SS-02",
+    "SS-03",
+    "SS-04",
+    "SS-05",
+    "SS-06",
+    "TS-01",
+    "TS-02",
+    "TS-03",
+    "WL1",
+    "WL2",
+    "WL3",
+    "WL4",
+    "WL5",
+    "WL6"
+  ]
+}

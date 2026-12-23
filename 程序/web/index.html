@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fr122 船体结构设计</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/drawing.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="identity" href="#input"><strong>Fr122</strong><span>船体结构设计</span></a>
+    <nav aria-label="工作区">
+      <a href="#input" data-view="input">任务输入</a>
+      <a href="#layout" data-view="layout">构件布置</a>
+      <a href="#results" data-view="results">过程与结果</a>
+    </nav>
+  </header>
+
+  <main id="input" class="page">
+    <div class="input-grid">
+      <section class="drawing" aria-label="横剖面示意">
+        <div class="drawing-title"><h1>Fr122 横剖面</h1><p>34 800 DWT 散货船，第 3 货舱</p></div>
+        <div class="switch drawing-switch" data-drawing="input-drawing" role="group" aria-label="横剖面显示范围"></div>
+        <canvas id="input-drawing" role="img" aria-label="Fr122 对称横剖面及旁桁人孔"></canvas>
+        <div class="legend"><span><i></i>板段</span><span><i class="girder"></i>底纵桁</span><span><i class="bone"></i>纵骨</span><span><i class="opening"></i>人孔</span></div>
+      </section>
+      <section class="entry">
+        <h2>任务参数</h2>
+        <p class="helper entry-intro">两套工况共用船长、吃水和构件布置。中拱与正剪填非负值，中垂与负剪填非正值。</p>
+        <form id="task-form">
+          <label class="group-label">组别预设<select id="preset" name="preset"></select></label>
+          <div class="dimensions">
+            <label>船长 L <span>m</span><input type="number" name="L" step="any" required></label>
+            <label>吃水 d <span>m</span><input type="number" name="d" step="any" required></label>
+          </div>
+          <div class="load-grid" id="load-grid"></div>
+          <label class="fem-option">
+            <input type="checkbox" name="fem_check" aria-describedby="fem-note">
+            <span><strong>进行有限元校核</strong><small id="fem-note">比较原图与本次优化截面的应力分布，完成后查看第 08 步。</small></span>
+          </label>
+          <div class="entry-actions">
+            <button type="submit" id="run-btn">运行两套工况</button>
+            <a href="#layout" id="layout-status">查看构件布置</a>
+          </div>
+          <p class="feedback" id="feedback" aria-live="polite"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <main id="layout" class="page" hidden>
+    <div class="layout-grid">
+      <section class="drawing layout-drawing" aria-label="构件位置示意">
+        <div class="drawing-title"><h1>构件布置</h1><p>点击图中构件或编号，可在右侧定位。三个详图均取右舷。</p></div>
+        <div class="switch drawing-switch" data-drawing="layout-drawing" role="group" aria-label="构件图显示范围"></div>
+        <canvas id="layout-drawing" role="img" aria-label="既有板段和纵骨位置"></canvas>
+        <div class="legend"><span><i></i>板段</span><span><i class="girder"></i>底纵桁</span><span><i class="bone"></i>纵骨</span><span><i class="opening"></i>人孔</span><span><i class="selected"></i>当前构件</span></div>
+      </section>
+      <section class="entry layout-entry">
+        <div class="heading-row"><h2>既有构件</h2><button type="button" class="secondary" id="reset-layout">恢复课程布置</button></div>
+        <div class="layout-instructions helper">
+          <p>右舷 y 从中线向外为正，z 从基线向上为正。左舷按中线镜像。</p>
+          <p>板段按 Δy、Δz 平移。纵骨随宿主板移动，也可沿板单独偏移。</p>
+        </div>
+        <div class="layout-controls">
+          <div class="switch" aria-label="构件类型"><button type="button" data-kind="plates" aria-pressed="true">板段</button><button type="button" data-kind="bones" aria-pressed="false">纵骨</button></div>
+          <label><span class="sr-only">按编号或名称筛选</span><input id="component-filter" type="search" placeholder="编号或名称"></label>
+        </div>
+        <div id="member-detail" class="member-detail" aria-live="polite"></div>
+        <div class="component-list" id="component-list"></div>
+        <p class="feedback" id="layout-feedback" aria-live="polite"></p>
+      </section>
+    </div>
+  </main>
+
+  <main id="results" class="page" hidden>
+    <div class="results-header">
+      <div><h1 id="results-title" tabindex="-1">过程与结果</h1><p id="run-status" aria-live="polite"></p></div>
+      <label>运行记录 <select id="run-select"></select></label>
+    </div>
+    <div class="results-layout">
+      <nav id="steps" aria-label="计算步骤"></nav>
+      <section class="result-stage" id="result-stage" aria-label="步骤过程文件"></section>
+    </div>
+  </main>
+
+  <dialog id="calculation-progress" aria-labelledby="progress-title">
+    <div class="progress-header">
+      <h2 id="progress-title" tabindex="-1" autofocus>计算进行中</h2>
+      <span id="progress-group"></span>
+    </div>
+    <p id="progress-status" role="status"></p>
+    <progress id="progress-bar" value="0" aria-label="计算步骤进度"></progress>
+    <p id="progress-detail" class="progress-detail"></p>
+    <ol id="progress-steps" aria-label="各步骤状态"></ol>
+    <p id="progress-feedback" class="feedback" role="status"></p>
+  </dialog>
+</body>
+</html>

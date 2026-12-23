@@ -1,6 +1,11 @@
 __pycache__/
 *.py[cod]
 .venv/
-/output/
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
+/计算结果/*
+!/计算结果/D组课程算例/
+/输入/*.json
+!/输入/D组课程算例.json

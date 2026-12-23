@@ -1,0 +1,110 @@
+{
+  "原图截面": {
+    "mesh": "贴体网格 · 全域二分",
+    "parent_elements_half": 26632,
+    "reference_height_m": 5.650974031218216,
+    "deck_check_height_m": 14.7,
+    "nu": 0.3,
+    "bending_basis": "分项截面模数",
+    "methods": {
+      "Q1": {
+        "elements_half": 665800,
+        "free_dof_half": 693616,
+        "shear_recovery_relative_error": 3.867931530621149e-09,
+        "linear_relative_residual": 3.7110774563196483e-09,
+        "assembly_and_solve_s": 3.2642237000000023,
+        "cut_equilibrium": [
+          {
+            "direction": "中拱／正剪",
+            "full_cut_kN": 7950.1872667576545,
+            "formula_same_geometry_kN": 7950.187354095325,
+            "bearing_plates_kN": 7950.1872667576545
+          },
+          {
+            "direction": "中垂／负剪",
+            "full_cut_kN": -7933.526572167972,
+            "formula_same_geometry_kN": -7933.526659322614,
+            "bearing_plates_kN": -7933.526572167972
+          }
+        ]
+      },
+      "GLL5": {
+        "elements_half": 26632,
+        "free_dof_half": 693616,
+        "shear_recovery_relative_error": 8.343548296707581e-09,
+        "linear_relative_residual": 6.464409109911943e-09,
+        "assembly_and_solve_s": 7.153394299999491,
+        "cut_equilibrium": [
+          {
+            "direction": "中拱／正剪",
+            "full_cut_kN": 7950.187524670544,
+            "formula_same_geometry_kN": 7950.187354095398,
+            "bearing_plates_kN": 7950.187524670545
+          },
+          {
+            "direction": "中垂／负剪",
+            "full_cut_kN": -7933.52682954037,
+            "formula_same_geometry_kN": -7933.526659322688,
+            "bearing_plates_kN": -7933.526829540371
+          }
+        ]
+      }
+    },
+    "shear_field_relative_L2_pct": 0.218453853092539,
+    "compute_s": 15.727636300000086
+  },
+  "优化截面": {
+    "mesh": "贴体网格 · 全域二分",
+    "parent_elements_half": 29580,
+    "reference_height_m": 5.779051916425607,
+    "deck_check_height_m": 16.542473664345156,
+    "nu": 0.3,
+    "bending_basis": "分项截面模数",
+    "methods": {
+      "Q1": {
+        "elements_half": 739500,
+        "free_dof_half": 770275,
+        "shear_recovery_relative_error": 4.12189848919553e-09,
+        "linear_relative_residual": 2.3173725536261015e-09,
+        "assembly_and_solve_s": 3.422331900000245,
+        "cut_equilibrium": [
+          {
+            "direction": "中拱／正剪",
+            "full_cut_kN": 7686.159066151585,
+            "formula_same_geometry_kN": 7686.159065515655,
+            "bearing_plates_kN": 7686.159066151078
+          },
+          {
+            "direction": "中垂／负剪",
+            "full_cut_kN": -7670.051678429497,
+            "formula_same_geometry_kN": -7670.051677794901,
+            "bearing_plates_kN": -7670.051678428992
+          }
+        ]
+      },
+      "GLL5": {
+        "elements_half": 29580,
+        "free_dof_half": 770275,
+        "shear_recovery_relative_error": 4.068152259506519e-09,
+        "linear_relative_residual": 3.211082226340899e-09,
+        "assembly_and_solve_s": 9.834745099999964,
+        "cut_equilibrium": [
+          {
+            "direction": "中拱／正剪",
+            "full_cut_kN": 7686.159213331276,
+            "formula_same_geometry_kN": 7686.159065515569,
+            "bearing_plates_kN": 7686.159213331276
+          },
+          {
+            "direction": "中垂／负剪",
+            "full_cut_kN": -7670.051825300754,
+            "formula_same_geometry_kN": -7670.051677794814,
+            "bearing_plates_kN": -7670.051825300754
+          }
+        ]
+      }
+    },
+    "shear_field_relative_L2_pct": 0.24496207878734622,
+    "compute_s": 18.48891029999959
+  }
+}
